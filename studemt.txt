@@ -1,0 +1,3 @@
+Student{name='Harry', email='s', course='s'}
+Student{name='Ron', email='f', course='f'}
+Student{name='Hermoine', email='q', course='q'}
